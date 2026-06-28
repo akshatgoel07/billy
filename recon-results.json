@@ -1,0 +1,107 @@
+[
+  {
+    "brand": "Blinkit",
+    "verdict": "💳 only bank/UPI alerts (amount-only)",
+    "route": "WEB (items) + bank alert (amount)",
+    "merchantSenders": [],
+    "bankRefs": 131,
+    "bankSenders": [
+      "hdfcbank"
+    ],
+    "evidence": null,
+    "allSendersSample": []
+  },
+  {
+    "brand": "Swiggy",
+    "verdict": "✅ ITEMIZED merchant email",
+    "route": "GMAIL PARSER",
+    "merchantSenders": [
+      "no-reply@swiggy.in (17)",
+      "noreply@swiggy.in (41)",
+      "no-reply_recruitment@swiggy.in (2)"
+    ],
+    "bankRefs": 78,
+    "bankSenders": [
+      "hdfcbank"
+    ],
+    "evidence": {
+      "subject": "Your Swiggy order was delivered on time",
+      "date": "2026-05-24T10:15:29.000Z",
+      "from": "noreply@swiggy.in",
+      "it": {
+        "likelyItemized": true,
+        "priceCount": 11,
+        "qtyMatches": 0,
+        "hasItemWords": true
+      },
+      "excerpt": "Delivery in 33 mins! ₹139 saved on this order ₹100 saved with FIRSTBITE coupon ₹39 saved with Swiggy ORDER JOURNEY California Burrito 19, Jalaram Estate, Arekere, Bannerghatta Road, Bengaluru, Karnataka 560076 May 24, 3:11 PM Akshat Flat 303, Ranka Colony, Bilekahalli, Bengaluru, Karnataka 560076, India, Bangalore May 24, 3:45 PM Order ID: 238585312823654 BILL DETAILS Mexican Paneer Rice Bowl (Regular) x1 ₹319 With No Lettuce (₹0) Restaurant Packaging ₹15.00 Platform fee with GST ₹17.58 Discount Applied (FIRSTBITE) - ₹100.00 Delivery Fee (FREE with Swiggy One) ₹39 FREE Taxes ₹12.45 Paid Via Cr"
+    },
+    "allSendersSample": [
+      "noreply@swiggy.in (41)",
+      "no-reply@swiggy.in (17)",
+      "no-reply_recruitment@swiggy.in (2)"
+    ]
+  },
+  {
+    "brand": "Zepto",
+    "verdict": "💳 only bank/UPI alerts (amount-only)",
+    "route": "WEB (items) + bank alert (amount)",
+    "merchantSenders": [],
+    "bankRefs": 71,
+    "bankSenders": [
+      "hdfcbank"
+    ],
+    "evidence": null,
+    "allSendersSample": [
+      "noreply@instahyre.com (1)"
+    ]
+  },
+  {
+    "brand": "Firstclub",
+    "verdict": "💳 only bank/UPI alerts (amount-only)",
+    "route": "WEB (items) + bank alert (amount)",
+    "merchantSenders": [],
+    "bankRefs": 2,
+    "bankSenders": [
+      "hdfcbank"
+    ],
+    "evidence": null,
+    "allSendersSample": []
+  },
+  {
+    "brand": "UrbanClub",
+    "verdict": "💳 only bank/UPI alerts (amount-only)",
+    "route": "WEB (items) + bank alert (amount)",
+    "merchantSenders": [],
+    "bankRefs": 5,
+    "bankSenders": [
+      "hdfcbank"
+    ],
+    "evidence": null,
+    "allSendersSample": []
+  },
+  {
+    "brand": "Pronto",
+    "verdict": "💳 only bank/UPI alerts (amount-only)",
+    "route": "WEB (items) + bank alert (amount)",
+    "merchantSenders": [],
+    "bankRefs": 11,
+    "bankSenders": [
+      "hdfcbank"
+    ],
+    "evidence": null,
+    "allSendersSample": []
+  },
+  {
+    "brand": "Swish",
+    "verdict": "💳 only bank/UPI alerts (amount-only)",
+    "route": "WEB (items) + bank alert (amount)",
+    "merchantSenders": [],
+    "bankRefs": 5,
+    "bankSenders": [
+      "hdfcbank"
+    ],
+    "evidence": null,
+    "allSendersSample": []
+  }
+]
