@@ -1,16 +1,4 @@
-// Billify — Gmail platform recon (v2, precise)
-// ------------------------------------------------------------
-// v1 was too broad: searching the brand name in From/Subject/Body matched
-// newsletters, job applications and bank statements that merely MENTION the
-// brand. v2 is precise:
-//   1. Genuine merchant emails  -> search From: <brand>, then keep only senders
-//      whose domain is the real merchant domain (swiggy.in, blinkit.com, ...).
-//   2. Itemization              -> parse the actual ORDER email body (subject
-//      hints like order/delivered/invoice), not just the newest match.
-//   3. Amount-only fallback     -> detect bank/UPI alerts (hdfcbank etc.) whose
-//      body mentions the brand — that's the "price but no items" source.
-//
-// Read-only. Reads creds from env. Run with:  pnpm recon
+// Billify — Gmail platform recon: identifies which platforms have parseable merchant emails. Run: pnpm recon
 
 import { ImapFlow } from "imapflow";
 import { simpleParser } from "mailparser";

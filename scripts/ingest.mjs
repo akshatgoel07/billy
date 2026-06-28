@@ -1,15 +1,4 @@
-// Billify — Gmail ingest
-// ------------------------------------------------------------
-// Builds the transaction ledger from Gmail:
-//   • HDFC UPI alerts   -> Rs.X ... towards VPA xyz (Merchant) ... UPI ref   (amount, merchant, date)
-//   • HDFC card alerts  -> Rs.X ... Credit Card ... towards MERCHANT on DATE  (amount, merchant, date)
-//   • Swiggy emails     -> itemized bill (items + total) — ENRICHES the matching bank row
-//
-// Bank alerts are the canonical amount source (complete, no double-count via UPI ref /
-// synthetic key). Swiggy emails attach item detail onto the matching Swiggy row.
-//
-// Idempotent: re-running re-reads the inbox and preserves any tags you set in the UI.
-// Read-only on Gmail. Writes data/transactions.json.  Run:  pnpm ingest
+// Billify — ingests HDFC bank alerts and Swiggy order emails into data/transactions.json. Run: pnpm ingest
 
 import { ImapFlow } from "imapflow";
 import { simpleParser } from "mailparser";

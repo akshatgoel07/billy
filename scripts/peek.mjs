@@ -1,6 +1,4 @@
-// Billify — peek at raw email bodies for a sender/keyword.
-// Usage: node --env-file=.env scripts/peek.mjs <fromTerm> [bodyTerm] [count]
-// Read-only. e.g.  node --env-file=.env scripts/peek.mjs hdfcbank blinkit 3
+// Billify — prints raw email bodies for a sender/keyword. Usage: node --env-file=.env scripts/peek.mjs <fromTerm> [bodyTerm] [count]
 
 import { ImapFlow } from "imapflow";
 import { simpleParser } from "mailparser";
