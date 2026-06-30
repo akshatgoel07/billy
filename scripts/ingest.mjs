@@ -159,8 +159,14 @@ async function main() {
     await client.logout();
   }
 
+  // Preserve manually-added rows (e.g. P2P / concert spends not parsed from mail) across re-ingest.
+  for (const t of existing.values()) {
+    if (t.source === "manual" && !txns.has(t.id)) txns.set(t.id, t);
+  }
+
   const transactions = [...txns.values()].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  const out = { generatedAt: new Date().toISOString(), platforms: [...TARGET], transactions };
+  const platforms = [...new Set([...TARGET, ...transactions.map((t) => t.platform)])];
+  const out = { generatedAt: new Date().toISOString(), platforms, transactions };
   writeFileSync(DATA_PATH, JSON.stringify(out, null, 2));
 
   // Summary

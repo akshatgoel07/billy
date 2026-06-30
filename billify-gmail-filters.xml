@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:apps="http://schemas.google.com/apps/2006">
+  <title>Billify Spend Filters</title>
+  <id>tag:mail.google.com,2008:filters:billify</id>
+  <author><name>Billify</name><email>akshathg7@gmail.com</email></author>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — all</title>
+    <id>tag:mail.google.com,2008:filter:billify-1</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="(from:hdfcbank &quot;debited&quot;) OR (from:swiggy.in) OR (from:zomato.com)"/>
+    <apps:property name="label" value="Spends"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — UPI</title>
+    <id>tag:mail.google.com,2008:filter:billify-2</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; &quot;VPA&quot;"/>
+    <apps:property name="label" value="Spends/UPI"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Credit Card</title>
+    <id>tag:mail.google.com,2008:filter:billify-3</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; &quot;credit card&quot;"/>
+    <apps:property name="doesNotHaveTheWord" value="VPA"/>
+    <apps:property name="label" value="Spends/Credit Card"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Ecommerce (all)</title>
+    <id>tag:mail.google.com,2008:filter:billify-4</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="(from:hdfcbank &quot;debited&quot; (blinkit OR grofers OR zepto OR firstclub OR urbanclap OR &quot;urban company&quot; OR pronto OR swish OR instamart OR zomato)) OR (from:swiggy.in) OR (from:zomato.com)"/>
+    <apps:property name="label" value="Spends/Ecommerce"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Blinkit</title>
+    <id>tag:mail.google.com,2008:filter:billify-5</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (blinkit OR grofers)"/>
+    <apps:property name="label" value="Spends/Ecommerce/Blinkit"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Zepto</title>
+    <id>tag:mail.google.com,2008:filter:billify-6</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; zepto"/>
+    <apps:property name="label" value="Spends/Ecommerce/Zepto"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Swiggy Instamart</title>
+    <id>tag:mail.google.com,2008:filter:billify-7</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; instamart"/>
+    <apps:property name="label" value="Spends/Ecommerce/Swiggy Instamart"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Swiggy</title>
+    <id>tag:mail.google.com,2008:filter:billify-8</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:swiggy.in"/>
+    <apps:property name="doesNotHaveTheWord" value="recruitment"/>
+    <apps:property name="label" value="Spends/Ecommerce/Swiggy"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Zomato</title>
+    <id>tag:mail.google.com,2008:filter:billify-9</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="(from:hdfcbank &quot;debited&quot; zomato) OR (from:zomato.com)"/>
+    <apps:property name="label" value="Spends/Ecommerce/Zomato"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Urban Company</title>
+    <id>tag:mail.google.com,2008:filter:billify-10</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (urbanclap OR &quot;urban company&quot; OR urbancompany)"/>
+    <apps:property name="label" value="Spends/Ecommerce/Urban Company"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Pronto</title>
+    <id>tag:mail.google.com,2008:filter:billify-11</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; pronto"/>
+    <apps:property name="label" value="Spends/Ecommerce/Pronto"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Firstclub</title>
+    <id>tag:mail.google.com,2008:filter:billify-12</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; firstclub"/>
+    <apps:property name="label" value="Spends/Ecommerce/Firstclub"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Swish</title>
+    <id>tag:mail.google.com,2008:filter:billify-13</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; swish"/>
+    <apps:property name="label" value="Spends/Ecommerce/Swish"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Investments</title>
+    <id>tag:mail.google.com,2008:filter:billify-14</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (zerodha OR zerodh OR groww OR upstox OR smallcase OR indmoney OR kuvera OR &quot;nippon india&quot; OR &quot;mutual fund&quot; OR &quot;angel one&quot; OR icicidirect OR billionbrains OR tijori)"/>
+    <apps:property name="label" value="Spends/Investments"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Software &amp; AI</title>
+    <id>tag:mail.google.com,2008:filter:billify-15</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (openai OR anthropic OR &quot;claude.ai&quot; OR openrouter OR godaddy OR github OR vercel OR netlify OR cloudflare OR digitalocean OR notion OR figma OR canva OR cursor OR &quot;google ireland&quot; OR &quot;google cloud&quot; OR adobe OR jetbrains OR replit OR supabase)"/>
+    <apps:property name="label" value="Spends/Software &amp; AI"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Travel</title>
+    <id>tag:mail.google.com,2008:filter:billify-16</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (indigo OR cleartrip OR makemytrip OR goibibo OR irctc OR redbus OR ixigo OR easemytrip OR yatra OR akbartravels OR &quot;air india&quot; OR airindia OR vistara OR spicejet OR akasa OR oyo OR airbnb OR &quot;booking.com&quot; OR agoda OR treebo OR uber OR olacabs OR &quot;ola.money&quot; OR rapido OR blusmart OR &quot;namma yatri&quot; OR fastag OR petrol OR fuel OR indianoil OR iocl OR bpcl OR hpcl OR packers OR movers)"/>
+    <apps:property name="label" value="Spends/Travel"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Shopping</title>
+    <id>tag:mail.google.com,2008:filter:billify-17</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (amazon OR flipkart OR myntra OR ajio OR meesho OR nykaa OR tatacliq OR croma OR dmart OR &quot;reliance retail&quot; OR &quot;reliance digital&quot; OR decathlon OR ikea OR lenskart OR uniqlo OR pepperfry OR &quot;vijay sales&quot;)"/>
+    <apps:property name="label" value="Spends/Shopping"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Bills &amp; Utilities</title>
+    <id>tag:mail.google.com,2008:filter:billify-18</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (airtel OR jio OR vodafone OR bsnl OR atria OR convergence OR bescom OR electricity OR &quot;water board&quot; OR broadband OR recharge OR postpaid OR &quot;tata power&quot; OR tatapower OR &quot;adani electricity&quot; OR billdesk OR &quot;mahanagar gas&quot;)"/>
+    <apps:property name="label" value="Spends/Bills &amp; Utilities"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — Dining</title>
+    <id>tag:mail.google.com,2008:filter:billify-19</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (restaurant OR cafe OR coffee OR bakers OR bakery OR biryani OR foods OR kitchen OR hotel OR beverage OR barbeque OR darshini OR andal OR eatclub OR eatfit OR faasos OR box8 OR behrouz OR dominos OR mcdonald OR pizza OR burger OR sweets OR dhaba OR tiffin OR &quot;ice cream&quot;)"/>
+    <apps:property name="label" value="Spends/Dining"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+  <entry>
+    <category term="filter"></category>
+    <title>Spends — People (P2P)</title>
+    <id>tag:mail.google.com,2008:filter:billify-20</id>
+    <content></content>
+    <apps:property name="hasTheWord" value="from:hdfcbank &quot;debited&quot; (okhdfcbank OR oksbi OR okaxis OR okicici OR pthdfc)"/>
+    <apps:property name="label" value="Spends/People"/>
+    <apps:property name="shouldArchive" value="false"/>
+  </entry>
+
+</feed>

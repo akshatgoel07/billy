@@ -9,6 +9,7 @@ export const PLATFORMS = [
   "UrbanClub",
   "Pronto",
   "Swish",
+  "Entertainment",
 ] as const;
 
 export type Platform = (typeof PLATFORMS)[number];
@@ -21,6 +22,7 @@ export const PLATFORM_COLOR: Record<string, string> = {
   UrbanClub: "var(--color-chart-5)", // red
   Pronto: "var(--color-chart-6)", // blue
   Swish: "var(--color-chart-7)", // emerald
+  Entertainment: "var(--color-chart-8)", // pink — concerts, events, etc.
 };
 
 export const platformColor = (p: string): string =>

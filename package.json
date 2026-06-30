@@ -8,7 +8,10 @@
     "start": "next start -p 3007",
     "lint": "eslint",
     "recon": "node --env-file=.env scripts/recon.mjs",
-    "ingest": "node --env-file=.env scripts/ingest.mjs"
+    "ingest": "node --env-file=.env scripts/ingest.mjs",
+    "label:dry": "node --env-file=.env scripts/label.mjs --dry",
+    "label:filters": "node --env-file=.env scripts/label.mjs --filters",
+    "label": "node --env-file=.env scripts/label.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
